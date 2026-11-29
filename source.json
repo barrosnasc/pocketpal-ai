@@ -45,6 +45,17 @@
       "category": "developer",
       "versions": [
         {
+          "version": "0.3.4",
+          "buildVersion": "16",
+          "marketingVersion": "0.3.4 · build 16",
+          "date": "2026-11-29T00:53:02+00:00",
+          "localizedDescription": "Build 16 do commit 3c003e334b4a. IPA verificado pelo publicador local.",
+          "downloadURL": "https://github.com/barrosnasc/ios-vision-worker/releases/download/ios-46207220650-1/VisionWorker-unsigned.ipa",
+          "size": 3075772,
+          "sha256": "9c568077943463622032b0fc09ad70bbc1b4c5fe2c211c77032d290c3b0ab226",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.3",
           "buildVersion": "15",
           "marketingVersion": "0.3.3 · build 15",
